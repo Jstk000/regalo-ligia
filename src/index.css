@@ -148,11 +148,11 @@
 }
 
 .movie-fade-in {
-  animation: slideFadeIn 950ms ease-in-out forwards;
+  animation: slideFadeIn 850ms ease-in-out forwards;
 }
 
 .movie-fade-out {
-  animation: slideFadeOut 950ms ease-in-out forwards;
+  animation: slideFadeOut 850ms ease-in-out forwards;
 }
 
 @keyframes kenBurns0 {
@@ -192,16 +192,16 @@
 }
 
 .ken-burns-0 {
-  animation: kenBurns0 6.5s ease-out forwards;
+  animation: kenBurns0 5.2s ease-out forwards;
 }
 .ken-burns-1 {
-  animation: kenBurns1 6.5s ease-out forwards;
+  animation: kenBurns1 5.2s ease-out forwards;
 }
 .ken-burns-2 {
-  animation: kenBurns2 6.5s ease-out forwards;
+  animation: kenBurns2 5.2s ease-out forwards;
 }
 .ken-burns-3 {
-  animation: kenBurns3 6.5s ease-out forwards;
+  animation: kenBurns3 5.2s ease-out forwards;
 }
 
 @media (prefers-reduced-motion: reduce) {

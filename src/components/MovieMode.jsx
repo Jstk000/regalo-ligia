@@ -10,8 +10,8 @@ import {
   VolumeX,
 } from 'lucide-react';
 
-const SLIDE_DURATION_MS = 5000;
-const FADE_DURATION_MS = 950;
+const SLIDE_DURATION_MS = 4000;
+const FADE_DURATION_MS = 850;
 
 export default function MovieMode({
   photos,
