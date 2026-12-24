@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Nunito", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-cream: #FAF3E8;
+  --color-cream-deep: #F1E3CC;
+  --color-ivory: #FFFDF8;
+  --color-burgundy: #7A1E2C;
+  --color-burgundy-dark: #54121C;
+  --color-burgundy-light: #9B283A;
+  --color-gold: #C99A45;
+  --color-gold-light: #E8C97E;
+  --color-gold-dark: #8F6722;
+  --color-ink: #2D181B;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+}
+
+/* Subtle warm heirloom album paper backdrop */
+.album-paper-bg {
+  background-color: #FAF3E8;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(232, 201, 126, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 85% 88%, rgba(122, 30, 44, 0.1) 0%, transparent 48%),
+    radial-gradient(circle at 50% 50%, rgba(255, 253, 248, 0.75) 0%, rgba(244, 232, 212, 0.45) 100%);
+}
+
+/* Warm evening velvet backdrop for movie ending & envelope highlight */
+.velvet-bg {
+  background-color: #2B0B11;
+  background-image:
+    radial-gradient(circle at 50% 24%, rgba(155, 40, 58, 0.55) 0%, rgba(74, 15, 24, 0.92) 55%, #1E070B 100%);
+}
+
+/* Ornate antique gold shimmer line */
+.gold-divider {
+  background: linear-gradient(90deg, transparent 0%, #C99A45 20%, #F2D68B 50%, #C99A45 80%, transparent 100%);
+}
+
+/* 3D Envelope Styles */
+.envelope-scene {
+  perspective: 1200px;
+}
+
+.envelope-flap {
+  transform-origin: top center;
+  transition: transform 850ms cubic-bezier(0.32, 1.05, 0.4, 1);
+  backface-visibility: visible;
+}
+
+.envelope-flap-open {
+  transform: rotateX(-176deg);
+}
+
+.envelope-letter-peek {
+  transition: transform 850ms cubic-bezier(0.22, 1, 0.36, 1), opacity 600ms ease;
+}
+
+/* Gentle entrance & floating animations */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 700ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes gentlePulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 1;
+  }
+}
+
+.animate-gentle-pulse {
+  animation: gentlePulse 2.8s ease-in-out infinite;
+}
+
+/* Soft falling Christmas stardust / snow */
+@keyframes snowFall {
+  0% {
+    transform: translate3d(0, -8vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--flake-opacity, 0.55);
+  }
+  88% {
+    opacity: var(--flake-opacity, 0.55);
+  }
+  100% {
+    transform: translate3d(var(--flake-drift, 24px), 108vh, 0) rotate(180deg);
+    opacity: 0;
+  }
+}
+
+.snowflake-particle {
+  animation-name: snowFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+/* Movie Mode Crossfade + Subtle Ken Burns (keeps faces fully visible) */
+@keyframes slideFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideFadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.movie-fade-in {
+  animation: slideFadeIn 950ms ease-in-out forwards;
+}
+
+.movie-fade-out {
+  animation: slideFadeOut 950ms ease-in-out forwards;
+}
+
+@keyframes kenBurns0 {
+  0% {
+    transform: scale(1) translate3d(0%, 0%, 0);
+  }
+  100% {
+    transform: scale(1.055) translate3d(0.7%, -0.4%, 0);
+  }
+}
+
+@keyframes kenBurns1 {
+  0% {
+    transform: scale(1.055) translate3d(-0.7%, 0.4%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0.3%, -0.2%, 0);
+  }
+}
+
+@keyframes kenBurns2 {
+  0% {
+    transform: scale(1) translate3d(-0.5%, 0.3%, 0);
+  }
+  100% {
+    transform: scale(1.055) translate3d(0.5%, -0.3%, 0);
+  }
+}
+
+@keyframes kenBurns3 {
+  0% {
+    transform: scale(1.05) translate3d(0.5%, 0.3%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(-0.4%, -0.3%, 0);
+  }
+}
+
+.ken-burns-0 {
+  animation: kenBurns0 6.5s ease-out forwards;
+}
+.ken-burns-1 {
+  animation: kenBurns1 6.5s ease-out forwards;
+}
+.ken-burns-2 {
+  animation: kenBurns2 6.5s ease-out forwards;
+}
+.ken-burns-3 {
+  animation: kenBurns3 6.5s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowflake-particle,
+  .animate-gentle-pulse,
+  .ken-burns-0,
+  .ken-burns-1,
+  .ken-burns-2,
+  .ken-burns-3 {
+    animation: none !important;
+  }
+}

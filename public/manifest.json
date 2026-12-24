@@ -1,0 +1,39 @@
+{
+  "id": "/regalo-ligia/",
+  "name": "Recuerdos de Ligia",
+  "short_name": "Recuerdos de Ligia",
+  "description": "Álbum fotográfico navideño de recuerdos para mi abuela Ligia.",
+  "lang": "es",
+  "start_url": "/regalo-ligia/",
+  "scope": "/regalo-ligia/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF3E8",
+  "theme_color": "#7A1E2C",
+  "icons": [
+    {
+      "src": "/regalo-ligia/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/regalo-ligia/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/regalo-ligia/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/regalo-ligia/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
