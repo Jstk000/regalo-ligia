@@ -178,13 +178,13 @@ export default function EnvelopeScreen({ initialOpened = false, onContinue }) {
               <div className="mt-4 sm:mt-5 space-y-3.5 sm:space-y-4 max-w-[62ch] text-xl sm:text-2xl md:text-[1.55rem] font-semibold leading-relaxed text-[#2D181B]">
                 <p>
                   Esta Navidad quise regalarte este álbum hecho con todo mi cariño,
-                  para que siempre tengas cerquita estos momentos tan lindos que
+                  para que siempre tengas cerca estos momentos tan lindos que
                   atesoramos contigo.
                 </p>
                 <p>
-                  Gracias por tu amor infinito, tus abrazos y por llenar nuestras
-                  vidas de recuerdos inolvidables. ¡Te quiero muchísimo y que tengas
-                  una muy Feliz Navidad!
+                  Gracias por tu cariño, tus abrazos y por dejarnos llenos de
+                  recuerdos inolvidables. ¡Te quiero muchísimo y que tengas una muy
+                  Feliz Navidad!
                 </p>
               </div>
 

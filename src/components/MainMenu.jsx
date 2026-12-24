@@ -36,7 +36,7 @@ export default function MainMenu({
         </p>
 
         {/* Two Giant Primary Buttons */}
-        <div className="mt-6 sm:mt-9 grid w-full max-w-4xl grid-cols-1 md:grid-cols-2 gap-4 sm:gap-7">
+        <div className="mt-6 sm:mt-9 grid w-full max-w-4xl grid-cols-1 md:grid-cols-[1.15fr_0.85fr] md:items-center gap-4 sm:gap-7">
           <button
             type="button"
             onClick={onOpenMovie}
@@ -57,16 +57,16 @@ export default function MainMenu({
           <button
             type="button"
             onClick={onOpenGallery}
-            className="group relative flex min-h-[155px] sm:min-h-[210px] flex-col items-center justify-center rounded-[2rem] border-[3px] border-[#C99A45] bg-gradient-to-br from-[#FFFDF8] via-[#FAF0DE] to-[#F3E1C2] p-6 sm:p-9 text-center text-[#5C1420] shadow-[0_18px_45px_rgba(92,20,32,0.14)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_24px_55px_rgba(92,20,32,0.22)] active:scale-[0.985] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#7A1E2C]"
+            className="group relative mx-auto w-[92%] md:w-full flex min-h-[130px] sm:min-h-[175px] flex-col items-center justify-center rounded-[1.75rem] border-[3px] border-[#C99A45] bg-gradient-to-br from-[#FFFDF8] via-[#FAF0DE] to-[#F3E1C2] p-5 sm:p-7 text-center text-[#5C1420] shadow-[0_18px_45px_rgba(92,20,32,0.14)] transition duration-200 hover:-translate-y-1 hover:shadow-[0_24px_55px_rgba(92,20,32,0.22)] active:scale-[0.985] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#7A1E2C]"
           >
-            <div className="pointer-events-none absolute inset-3 rounded-[1.45rem] border border-[#C99A45]/45" />
-            <div className="mb-3.5 flex h-16 w-16 sm:h-20 sm:w-20 items-center justify-center rounded-full bg-[#7A1E2C] text-[#F8E2A6] shadow-lg border-2 border-[#D9A84E] transition-transform duration-200 group-hover:scale-105">
-              <Images className="h-8 w-8 sm:h-10 sm:w-10" aria-hidden="true" />
+            <div className="pointer-events-none absolute inset-2.5 rounded-[1.25rem] border border-[#C99A45]/45" />
+            <div className="mb-3 flex h-14 w-14 sm:h-16 sm:w-16 items-center justify-center rounded-full bg-[#7A1E2C] text-[#F8E2A6] shadow-lg border-2 border-[#D9A84E] transition-transform duration-200 group-hover:scale-105">
+              <Images className="h-7 w-7 sm:h-8 sm:w-8" aria-hidden="true" />
             </div>
-            <span className="font-serif text-3xl sm:text-4xl font-bold leading-snug text-[#6E1725]">
+            <span className="font-serif text-2xl sm:text-[2rem] font-bold leading-snug text-[#6E1725]">
               Ver Todas las Fotos
             </span>
-            <span className="mt-1.5 text-lg sm:text-xl font-semibold text-[#5E3A3F]">
+            <span className="mt-1.5 text-base sm:text-lg font-semibold text-[#5E3A3F]">
               Explora el álbum y tus favoritas ❤️
             </span>
           </button>
