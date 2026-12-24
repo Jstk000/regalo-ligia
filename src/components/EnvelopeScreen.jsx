@@ -193,7 +193,7 @@ export default function EnvelopeScreen({ initialOpened = false, onContinue }) {
                   Con todo mi amor,
                 </p>
                 <p className="font-serif text-2xl sm:text-3xl font-bold text-[#54121C] mt-0.5">
-                  Tu nieto ❤️
+                  Tu nieto favorito ❤️
                 </p>
               </div>
 
