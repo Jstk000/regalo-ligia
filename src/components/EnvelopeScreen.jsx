@@ -55,7 +55,7 @@ export default function EnvelopeScreen({ initialOpened = false, onContinue }) {
                 }`}
               >
                 <span className="font-serif text-xl sm:text-2xl font-bold text-[#7A1E2C]">
-                  Querida abuela Ligia...
+                  Para mi amiga secreta Ligia...
                 </span>
                 <div className="mt-3 h-[2px] w-24 gold-divider" />
                 <div className="mt-3 space-y-2 w-4/5 opacity-45">
@@ -172,7 +172,7 @@ export default function EnvelopeScreen({ initialOpened = false, onContinue }) {
               </div>
 
               <h1 className="font-serif text-3xl sm:text-4xl md:text-[2.85rem] font-bold text-[#7A1E2C] leading-tight">
-                Querida abuela Ligia,
+                Para mi amiga secreta Ligia,
               </h1>
 
               <div className="mt-4 sm:mt-5 space-y-3.5 sm:space-y-4 max-w-[62ch] text-xl sm:text-2xl md:text-[1.55rem] font-semibold leading-relaxed text-[#2D181B]">
